@@ -1,0 +1,5 @@
+# Attach signed distributions to GitHub Releases. Only track repository documentation.
+*
+!/.gitignore
+!/README.md
+!/RELEASING.md
